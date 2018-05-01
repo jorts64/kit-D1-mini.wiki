@@ -1,5 +1,10 @@
 Sensor de temperatura i humitat DHT11 amb protocol I2C.
 
+Temperatura: -20~60°C (±0.5°C) 
+Humitat: 20-95%RH (±5%RH)
+
+Nota de WeMos: Les dades de temperatura i humitat llegits del sensor son el resultat de la darrera mesura (el sensor farà una nova mesura després de llegir les dades del sensor). Per a obtenir dades en temps real, cal llegir dues vegades. No es recomana llegir repetidament el sensor, l'interval de lectura ha de ser superior a 2 segons per a assegurar mesures precises.
+
 ![Sensor DHT](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/258-1141-large.jpg)
 
 Nosaltres hem separat el sensor del shield, així podem utilitzar el shield com a connector del bus I2C
