@@ -7,6 +7,8 @@ Malauradament D1 s'utilitza típicament com SCL al bus I2C. Es a dir, si fe serv
 ## Exemples de codi
 * [Intermitent 2s](https://github.com/jorts64/kit-D1-mini/blob/master/examples/relay/relay.ino)
 
+## Alternatives que no bloquen el bus I2C
+* Robotdyn té un [relay shield amb el pin configurable](https://robotdyn.com/wifi-d1-mini-shield-contact-relay.html)
 
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:relay_shield](https://wiki.wemos.cc/products:d1_mini_shields:relay_shield)
