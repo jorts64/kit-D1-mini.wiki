@@ -11,6 +11,6 @@ kit wemos D1 mini: documentació, llibreria d'exemples
 * [[Datalogger shield]]
 * [[Buzzer shield]]
 * [[Relay shield]]
-* Segon D1 mini
+* Segon D1 mini, amb connectors femelles per fer-lo servir cm a base.
 
 ![kit](https://github.com/jorts64/kit-D1-mini/blob/master/docs/kit1.jpg)
