@@ -2,7 +2,7 @@
 kit wemos D1 mini: documentació, llibreria d'exemples
 
 ## Contingut
-* [[tripler base]] amb [[D1 mini]], connector I2C ([[DHT shield]]) i [[terminals]]
+* [[tripler base]] amb [[D1 mini]], connector I2C ([[DHT shield]]) i terminals mascle
 * [[protoboard shield]] amb [[semàfor 2 leds]]
 * [[WS2812B RGB Shield]]
 * [[OLED Shield]]
