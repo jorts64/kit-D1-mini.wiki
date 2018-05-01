@@ -6,4 +6,6 @@ Incorpora 3 línies d'alimentació (GND - 3,3V - 5) a la part inferior.
 
 En el nostre cas hem soldat connectors mascle al terç dret, per facilitar el desenvolupament amb components externs.
 
+## Enllaços
+* [https://wiki.wemos.cc/products:d1_mini_shields:tripler_base](https://wiki.wemos.cc/products:d1_mini_shields:tripler_base)
 
