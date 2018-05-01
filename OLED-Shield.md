@@ -4,6 +4,9 @@ Les primeres versions del kit fan servir la [versió 1.1.0](https://wiki.wemos.c
 
 ![OLED shield](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/225-935-thickbox.jpg)
 
+## Exemples de codi
+* Els millors resultats els he aconseguit amb la [llibreria Sparkfun Micro OLED](https://github.com/sparkfun/SparkFun_Micro_OLED_Arduino_Library), encara que ha calgut un [exemple modificat](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED/OLED.ino) configrat per a I2C i amb canvis per a evitar problemes amb el WatchDog
+
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:oled_shield](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield)
 * [http://robotpersonal.es/product.php?id_product=225](http://robotpersonal.es/product.php?id_product=225)
