@@ -1,0 +1,6 @@
+Aquest mòdul porta un relé (connectat a D1) amb el qual podem controlar fins i tot circuits a CA de 220V.
+
+Malauradament D1 s'utilitza típicament com SCL al bus I2C. Es a dir, si fe servir aquest mòdul no podrem utilitzar shields amb connexió I2C. 
+
+![relay shield](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/226-929-thickbox.jpg)
+
