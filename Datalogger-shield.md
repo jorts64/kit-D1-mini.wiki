@@ -5,3 +5,6 @@ El rellotge utilitza el bus I2C (D1 SCL, D2 SDA).
 El lector microSD utilitza tots quatre pins D5, D6, D7 i D8.
 
 ![datalogger shield](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/DataLog-Shield-for-WeMos-D1-mini-RTC-DS1307-with-battery-MicroSD-with-pin-headers-set.jpg)
+
+## Enllaços
+* [https://robotdyn.com/wifi-d1-mini-data-logger-shield-rtc-ds1307-with-battery-microsd.html](https://robotdyn.com/wifi-d1-mini-data-logger-shield-rtc-ds1307-with-battery-microsd.html)
