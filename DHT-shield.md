@@ -10,3 +10,6 @@ Nota de WeMos:
 
 Nosaltres hem separat el sensor del shield, així podem utilitzar el shield com a connector del bus I2C
 
+## Enllaços
+* [https://wiki.wemos.cc/products:d1_mini_shields:dht_shield](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield)
+* [http://robotpersonal.es/product.php?id_product=258](http://robotpersonal.es/product.php?id_product=258)
