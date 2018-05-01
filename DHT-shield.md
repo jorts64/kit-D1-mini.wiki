@@ -10,6 +10,9 @@ Nota de WeMos:
 
 Nosaltres hem separat el sensor del shield, així podem utilitzar el shield com a connector del bus I2C
 
+## Exemples de codi
+* És molt fàcil el seu ús amb la llibreria [WEMOS_DHT12_Arduino_Library](https://github.com/wemos/WEMOS_DHT12_Arduino_Library). En aquest exemple es [llegeix la temperatuira i la humitat i es mostren pel canal sèrie](https://github.com/jorts64/kit-D1-mini/blob/master/examples/DHT/DHT.ino)
+
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:dht_shield](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield)
 * [http://robotpersonal.es/product.php?id_product=258](http://robotpersonal.es/product.php?id_product=258)
