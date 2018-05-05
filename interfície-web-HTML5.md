@@ -1,0 +1,7 @@
+També hem afegit un seguit d'exemples on s'interacciona amb el D1 mini via web:
+* [Color_Picker](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Color_Picker/Color_Picker.ino), on seleccionem el color del shield RGB amb controls gràfics del navegador
+* [WiFi_Config](https://github.com/jorts64/kit-D1-mini/tree/master/examples/WiFiConfig), on es simula una EEPROM amb una zona de la flash on desem via web els paràmetres de xarxa. Aquest servidor s'activa amb un polsador al RST
+* [canvasjs](https://github.com/jorts64/kit-D1-mini/blob/master/examples/canvasjs/canvasjs.ino) , on s'utilitza aquesta llibreria per generar gràfiques de les dades recollides
+* [gauge](https://github.com/jorts64/kit-D1-mini/blob/master/examples/gauge/gauge.ino), on s'utilitza aquesta llibreria per visualitzar de forma gràfica les dades en temps real
+* [slider](https://github.com/jorts64/kit-D1-mini/blob/master/examples/slider/slider.ino), on selesccionem el color del shield RGB amb controls lliscants
+* [thingspeak](https://github.com/jorts64/kit-D1-mini/blob/master/examples/thingspeak/thingspeak.ino) i [thingspeak2c](https://github.com/jorts64/kit-D1-mini/blob/master/examples/thingspeak2c/thingspeak2c.ino) on utilitzem aquest servei de MatLab enregistrant les nostres dades d'un o més sensors, respectivament.
