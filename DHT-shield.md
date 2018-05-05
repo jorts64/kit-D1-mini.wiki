@@ -12,6 +12,10 @@ Nosaltres hem separat el sensor del shield, així podem utilitzar el shield com 
 
 ## Exemples de codi
 * És molt fàcil el seu ús amb la llibreria [WEMOS_DHT12_Arduino_Library](https://github.com/wemos/WEMOS_DHT12_Arduino_Library). En aquest exemple es [llegeix la temperatura i la humitat i es mostren pel canal sèrie](https://github.com/jorts64/kit-D1-mini/blob/master/examples/DHT/DHT.ino)
+* Podem crear un servidor web que fa una gràfica de les dades amb la llibreria [canvasjs](https://github.com/jorts64/kit-D1-mini/blob/master/examples/canvasjs/canvasjs.ino)
+* Podem veure gràficament les dades en temps real amb la llibreria [gauge](https://github.com/jorts64/kit-D1-mini/blob/master/examples/gauge/gauge.ino)
+* Podem enregistrar a ThingSpeak les nostres dades, com veieu als exemples thingspeak](https://github.com/jorts64/kit-D1-mini/blob/master/examples/thingspeak/thingspeak.ino) i [thingspeak2c](https://github.com/jorts64/kit-D1-mini/blob/master/examples/thingspeak2c/thingspeak2c.ino) 
+
 
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:dht_shield](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield)
