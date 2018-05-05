@@ -11,6 +11,8 @@ kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interess
 * [[Datalogger shield]]
 * [[Buzzer shield]]
 * [[Relay shield]]
-* Segon D1 mini, amb connectors femelles per fer-lo servir cm a base.
+* Segon D1 mini, amb connectors femelles per fer-lo servir com a base.
+
+S'inclou el [codi OpenSCad](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20R2.scad) i l'arxiu [STL per a impresió 3D](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20R2.stl) de la capsa, a mida per a un estoig de video VHS
 
 ![kit](https://github.com/jorts64/kit-D1-mini/blob/master/docs/kit1.jpg)
