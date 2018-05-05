@@ -5,6 +5,7 @@ Malauradament D2 s'utilitza típicament com SDA al bus I2C. Es a dir, si utilitz
 
 ## Exemples de codi
 * Utilitzant la [llibreria Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) podem fer [variacions sobre el color verd](https://github.com/adafruit/Adafruit_NeoPixel)
+* Podem canviar via web el color amb un [Color_Picker](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Color_Picker/Color_Picker.ino) o amb uns [slider](https://github.com/jorts64/kit-D1-mini/blob/master/examples/slider/slider.ino)
 
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:ws2812b_rgb_shield](https://wiki.wemos.cc/products:d1_mini_shields:ws2812b_rgb_shield)
