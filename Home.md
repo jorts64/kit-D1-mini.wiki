@@ -1,5 +1,5 @@
 # kit-D1-mini
-kit wemos D1 mini: documentació, llibreria d'exemples
+kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interessants els que utilitzen una [[interfície web HTML5]])
 
 ## Contingut
 * [[tripler base]] amb [[D1 mini]], connector I2C ([[DHT shield]]) i terminals mascle
