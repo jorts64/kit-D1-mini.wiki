@@ -5,3 +5,6 @@ Els mòduls D1 mini són una opció molt interessant i econòmica. Porten l'ante
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1:d1_mini](https://wiki.wemos.cc/products:d1:d1_mini)
 * [http://robotpersonal.es/product.php?id_product=223](http://robotpersonal.es/product.php?id_product=223)
+
+## Especificacions
+* [Esquema (V3.0.0)](https://github.com/jorts64/kit-D1-mini/blob/master/docs/sch_d1_mini_v3.0.0.pdf)
