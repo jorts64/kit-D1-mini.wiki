@@ -1,6 +1,8 @@
 # kit-D1-mini
 kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interessants els que utilitzen una [[interfície web HTML5]])
 
+Per utilitzar aquest kit necessitarem una [[instal·lació de l'Arduino IDE amb l'extensió per treballar amb els xips ESP8266]]
+
 ## Contingut
 * [[tripler base]] amb [[D1 mini]], connector I2C ([[DHT shield]]) i terminals mascle
 * [[protoboard shield]] amb [[semàfor 2 leds]]
