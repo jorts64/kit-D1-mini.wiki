@@ -16,6 +16,9 @@ Ara podem anar a _Eines-> Tarja -> Gestor targes_ i escollir _esp8266_ per insta
 
 ![https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP4.png](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP4.png)
 
-Finalment baixem l'arxiu 
+Finalment baixem l'arxiu [https://github.com/esp8266/arduino-esp8266fs-plugin/releases/download/0.3.0/ESP8266FS-0.3.0.zip](https://github.com/esp8266/arduino-esp8266fs-plugin/releases/download/0.3.0/ESP8266FS-0.3.0.zip) i el descomprimiu a la carpeta _tools_ (potser haureu de crear aquesta carpeta) de la carpeta _Arduino_ del vostre espai personal
+
+![https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP5.png](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP5.png)
+
 
 Podeu trobar més informació a [https://github.com/esp8266/Arduino](https://github.com/esp8266/Arduino)
