@@ -16,3 +16,6 @@ Ara podem anar a _Eines-> Tarja -> Gestor targes_ i escollir _esp8266_ per insta
 
 ![https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP4.png](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP4.png)
 
+Finalment baixem l'arxiu 
+
+Podeu trobar més informació a [https://github.com/esp8266/Arduino](https://github.com/esp8266/Arduino)
