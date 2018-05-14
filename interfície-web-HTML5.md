@@ -1,4 +1,5 @@
 També hem afegit un seguit d'exemples on s'interacciona amb el D1 mini via web:
+* [RelayRemote](https://github.com/jorts64/kit-D1-mini/blob/master/examples/RelayRemote/RelayRemote.ino), on controlem un relé via web
 * [Color_Picker](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Color_Picker/Color_Picker.ino), on seleccionem el color del shield RGB amb controls gràfics del navegador
 * [WiFi_Config](https://github.com/jorts64/kit-D1-mini/tree/master/examples/WiFiConfig), on es simula una EEPROM amb una zona de la flash on desem via web els paràmetres de xarxa. Aquest servidor s'activa amb un polsador al RST
 * [canvasjs](https://github.com/jorts64/kit-D1-mini/blob/master/examples/canvasjs/canvasjs.ino) , on s'utilitza aquesta llibreria per generar gràfiques de les dades recollides
