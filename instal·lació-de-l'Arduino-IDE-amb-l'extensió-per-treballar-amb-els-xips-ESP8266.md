@@ -4,7 +4,7 @@ Una vegada instal·lat, hem d'anar a _Fitxer->Preferències_
 
 ![https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP1.png](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/arduinoESP1.png)
 
-I omplir l'opció _URLS adiccionals de Gestors de plaques_ amb 
+I omplir l'opció _URLs adiccionals de Gestors de plaques_ amb 
 
 `http://arduino.esp8266.com/stable/package_esp8266com_index.json`
 
