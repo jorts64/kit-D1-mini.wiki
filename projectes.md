@@ -1,0 +1,1 @@
+A la carpeta [projectes ](https://github.com/jorts64/kit-D1-mini/tree/master/projectes) trobareu tot un seguit de treballs IoT desenvolupats pels meus alumnes amb el D1 mini.
