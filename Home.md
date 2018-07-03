@@ -1,5 +1,5 @@
 # kit-D1-mini
-kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interessants els que utilitzen una [[interfície web HTML5]])
+kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interessants els que utilitzen una [[interfície web HTML5]]) i de [[projectes]] realitzats a 4t d'ESO i Batxillerat 
 
 Per utilitzar aquest kit necessitarem una [[instal·lació de l'Arduino IDE amb l'extensió per treballar amb els xips ESP8266]]
 
