@@ -18,3 +18,5 @@ Per utilitzar aquest kit necessitarem una [[instal·lació de l'Arduino IDE amb 
 S'inclou el [codi OpenSCad](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20R2.scad) i l'arxiu [STL per a impresió 3D](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20R2.stl) de la capsa, a mida per a un estoig de video VHS
 
 ![kit](https://github.com/jorts64/kit-D1-mini/blob/master/docs/kit1.jpg)
+
+Octubre 2018: Després de l'experiència del curs anterior, on els meus alumnes de 1r de Batxillerat les van fer servir als seus projectes, que van presentar al Maker Faire Barcelona 2018 i pels qual van guanyar una distinció Maker of Merit, vaig revisar el kit introduïnt materials encara no disponibles al distribuïdor espanyol: [[kit-D1-mini-R1]]
