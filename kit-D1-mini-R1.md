@@ -14,7 +14,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * [Buzzer shield](https://wiki.wemos.cc/products:d1_mini_shields:buzzer_shield) sense canvis (pin D5)
 * [Relay shield V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:relay_shield), (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
 * [DHT shield V3.0.0](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield), sense separar el sensor, ja que utilitza un connector específic. Reemplaça l'anterior que es separava per aconseguir el connector I2C, ara a la placa triple.
-* Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (D3, D4)
+* Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (Tx=D3, Rx=D4)
 * Afegit [PIR shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield) (D6)
 * Eliminat 2n D1-mini
 * Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
