@@ -1,6 +1,8 @@
 # Kit D1 mini R1
 Amb la intenció de guanyar compatibilitat entre els mòduls i millorar les prestacions del kit, a l'octubre del 2018 vaig dissenyar una revisió d'aquest on no em vaig limitar als productes disponibles al distribuïdor espanyol.
 
+Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [prototips comercials](https://github.com/jorts64/kit-D1-mini/blob/master/docs/Projectes%20kit%20D1%20R1%20-%20Full%201.pdf)
+
 ## Modificacions
 * A la tripler base s'han afegit pins per tenir una sortida de servo a 5V (connectat a D6) i connexions I2C (s'elimina el connector DHT shield, que a la nova versió fa servir un connector específic en trencar la placa)
 * Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
