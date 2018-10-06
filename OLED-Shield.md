@@ -4,6 +4,11 @@ Les primeres versions del kit fan servir la [versió 1.1.0](https://wiki.wemos.c
 
 ![OLED shield](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/225-935-thickbox.jpg)
 
+## Actualitzacions
+Wemos (ara LOLIN) ha actualitzat aquest shield incorporant 2 polsadors laterals amb connexió configurable.
+Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem els pins sense connectar per evitar incompatibilitats amb altres shields
+![OLED Shield V2.0.0](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/oled_v2.0.0_2_16x9.jpg)
+
 ## Exemples de codi
 * Els millors resultats els he aconseguit amb la [llibreria sparkfun/Micro_OLED_Breakout](https://github.com/sparkfun/Micro_OLED_Breakout), encara que ha calgut un [exemple modificat](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED/OLED.ino) configurat per a I2C i amb alguns canvis per a evitar problemes amb el WatchDog
 
