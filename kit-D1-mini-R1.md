@@ -6,18 +6,18 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 ## Modificacions
 * A la tripler base s'han afegit pins per tenir una sortida de servo a 5V (connectat a D6) i connexions I2C (s'elimina el connector DHT shield, que a la nova versió fa servir un connector específic en trencar la placa)
 * Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
-* Canvi de la WS2812B RGB Shield per la RGB shield, configurable i amb 7 LEDs RGB (connectada a D8)
-* OLED shield V2.0.0, però sense connectar els polsadors
-* Matrix LED shield sense canvis
-* 1 button shield sense canvis
-* RTC shield reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
-* Buzzer shield sense canvis (pin D5)
-* Relay shield V2.0.0, (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
-* DHT shield V3.0.0, sense separar el sensor, ja que utilitza un connector específic. Reemplaça l'anterior que es separava per aconseguir el connector I2C, ara a la placa triple.
-* Afegit IR controller Shield (D3, D4)
-* Afegit PIR shield (D6)
+* Canvi de la WS2812B RGB Shield per la [RGB shield](https://wiki.wemos.cc/products:d1_mini_shields:rgb_led_shield), configurable i amb 7 LEDs RGB (connectada a D8)
+* OLED shield [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
+* [Matrix LED shield](https://wiki.wemos.cc/products:d1_mini_shields:matrix_led_shield) sense canvis
+* [1 button shield](https://wiki.wemos.cc/products:d1_mini_shields:1-button_shield) sense canvis
+* [RTC shield](https://robotdyn.com/wifi-d1-mini-shield-rtc-ds1307-real-time-clock-with-battery.html) reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
+* [Buzzer shield](https://wiki.wemos.cc/products:d1_mini_shields:buzzer_shield) sense canvis (pin D5)
+* [Relay shield V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:relay_shield), (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
+* [DHT shield V3.0.0](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield), sense separar el sensor, ja que utilitza un connector específic. Reemplaça l'anterior que es separava per aconseguir el connector I2C, ara a la placa triple.
+* Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (D3, D4)
+* Afegit [PIR shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield) (D6)
 * Eliminat 2n D1-mini
-* Afegit Arduino mini Pro com a esclau I2C
+* Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
 * Shields de connexions CON1 (D6 i 5V a J3, D0 D5 i 3,3V a J4) i CON2 (A0 i 3,3V a J3, D1 D2 i 3,3V a J4) configurades a partir d'un shield de connexions de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
