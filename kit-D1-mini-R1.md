@@ -1,4 +1,4 @@
-# Kit D1 mini R1
+
 Amb la intenció de guanyar compatibilitat entre els mòduls i millorar les prestacions del kit, a l'octubre del 2018 vaig dissenyar una revisió d'aquest on no em vaig limitar als productes disponibles al distribuïdor espanyol.
 
 Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [prototips comercials](https://github.com/jorts64/kit-D1-mini/blob/master/docs/Projectes%20kit%20D1%20R1%20-%20Full%201.pdf)
