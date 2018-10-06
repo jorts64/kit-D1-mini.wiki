@@ -20,7 +20,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
-* Shields de connexions CON1 (D6 i 5V a J3, D0 D5 i 3,3V a J4) i CON2 (A0 i 3,3V a J3, D1 D2 i 3,3V a J4) configurades a partir d'un shield de connexions de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
-* Dual base
+* Shields de connexions CON1 (D6 i 5V a J3, D0 D5 i 3,3V a J4) i CON2 (A0 i 3,3V a J3, D1 D2 i 3,3V a J4) configurades a partir d'un [[Shield de connexions]] de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
+* [Dual base](https://wiki.wemos.cc/products:d1_mini_shields:dual_base)
 
 
