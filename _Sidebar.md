@@ -1,5 +1,4 @@
 # [Versió inicial](https://github.com/jorts64/kit-D1-mini/wiki)
-Abril 2018
 [[tripler-base]] 
 [[D1-mini]] 
 [[WS2812B-RGB-Shield]] 
@@ -13,7 +12,6 @@ Abril 2018
 [[semàfor-2-leds]]
 
 # [[kit-D1-mini-R1]]
-Octubre 2018
 [[tripler-base]] 
 [[D1-mini]] 
 [[RGB-shield]] 
