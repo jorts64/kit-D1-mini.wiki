@@ -12,8 +12,8 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * [[RTC shield]] reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
 * [[Buzzer-shield]] sense canvis (pin D5)
 * [[DHT-shield]] [V3.0.0](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield), sense separar el sensor, ja que utilitza un connector específic. Reemplaça l'anterior que es separava per aconseguir el connector I2C, ara a la placa triple.
-* Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (Tx=D3, Rx=D4)
-* Afegit [PIR shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield) (D6)
+* Afegit [[IR controller Shield]]
+* Afegit [[PIR shield]] (D6)
 * Eliminat 2n D1-mini
 * [[OLED shield]] [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
 * Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
