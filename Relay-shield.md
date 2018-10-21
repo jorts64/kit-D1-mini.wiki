@@ -14,6 +14,6 @@ Malauradament D1 s'utilitza típicament com SCL al bus I2C. Es a dir, si fe serv
 ![relay shield V2.0.0](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/relay_v2.0.0_2_16x9.jpg) 
 
 ## Enllaços
-* [https://wiki.wemos.cc/products:d1_mini_shields:relay_shield](https://wiki.wemos.cc/products:d1_mini_shields:relay_shield)
-* [http://robotpersonal.es/product.php?id_product=226](http://robotpersonal.es/product.php?id_product=226)
+* [https://wiki.wemos.cc/products:retired:relay_shield_v1.0.0](https://wiki.wemos.cc/products:retired:relay_shield_v1.0.0)
+* [http://robotpersonal.es/product.php?id_product=226](http://robotpersonal.es/product.php?id_product=226). Actualment aquest proveïdor ja serveix la versió 2 d'aquest shield
 
