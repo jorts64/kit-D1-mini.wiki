@@ -8,7 +8,6 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
 * Canvi de la WS2812B RGB Shield per la [[RGB shield]], configurable i amb 7 LEDs RGB (connectada a D8)
 * [[Relay shield V2.0.0]], (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
-* OLED shield [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
 * [Matrix LED shield](https://wiki.wemos.cc/products:d1_mini_shields:matrix_led_shield) sense canvis
 * [1 button shield](https://wiki.wemos.cc/products:d1_mini_shields:1-button_shield) sense canvis
 * [RTC shield](https://robotdyn.com/wifi-d1-mini-shield-rtc-ds1307-real-time-clock-with-battery.html) reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
@@ -17,6 +16,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (Tx=D3, Rx=D4)
 * Afegit [PIR shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield) (D6)
 * Eliminat 2n D1-mini
+* OLED shield [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
 * Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
