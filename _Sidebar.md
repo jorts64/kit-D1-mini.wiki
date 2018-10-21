@@ -25,7 +25,7 @@
 [[DHT-shield]] 
 [[IR-controller-Shield]] 
 [[PIR-shield]]
-[[OLED-shield-V2.0.0]]
+[[OLED-shield]]
 semafor
 Arduino esclau
 
