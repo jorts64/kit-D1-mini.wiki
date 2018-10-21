@@ -13,7 +13,7 @@
 
 ***
 
-# [[kit-D1-mini-R1]]
+# [[Revisió OCT18]](https://github.com/jorts64/kit-D1-mini/wiki/kit-D1-mini-R1)
 [[tripler-base]] 
 [[D1-mini]] 
 [[RGB-shield]] 
