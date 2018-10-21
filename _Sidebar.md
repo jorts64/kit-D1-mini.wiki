@@ -2,4 +2,6 @@
 [[tripler-base]] 
 [[D1-mini]] 
 [[RGB-shield]] 
+[[Relay-shield-V2.0.0]]
+[[Matrix-led-shield]] 
 
