@@ -10,7 +10,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * [[Relay shield V2.0.0]], (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
 * [Matrix LED shield](https://wiki.wemos.cc/products:d1_mini_shields:matrix_led_shield) sense canvis
 * [1 button shield](https://wiki.wemos.cc/products:d1_mini_shields:1-button_shield) sense canvis
-* [RTC shield](https://robotdyn.com/wifi-d1-mini-shield-rtc-ds1307-real-time-clock-with-battery.html) reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
+* [[RTC shield]] reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
 * [Buzzer shield](https://wiki.wemos.cc/products:d1_mini_shields:buzzer_shield) sense canvis (pin D5)
 * [DHT shield V3.0.0](https://wiki.wemos.cc/products:d1_mini_shields:dht_shield), sense separar el sensor, ja que utilitza un connector específic. Reemplaça l'anterior que es separava per aconseguir el connector I2C, ara a la placa triple.
 * Afegit [IR controller Shield](https://wiki.wemos.cc/products:d1_mini_shields:ir_controller_shield) (Tx=D3, Rx=D4)
