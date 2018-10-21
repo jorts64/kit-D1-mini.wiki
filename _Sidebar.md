@@ -7,6 +7,12 @@
 [[1-button-shield]] 
 [[RTC-shield]] 
 [[Buzzer-shield]] 
+[[DHT-shield]] 
+[[IR-controller-Shield]] 
+[[PIR-shield]]
+[[OLED-shield-V2.0.0]]
+semafor
+Arduino esclau
 
 
 
