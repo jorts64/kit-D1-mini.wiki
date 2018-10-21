@@ -5,6 +5,8 @@
 [[Relay-shield-V2.0.0]]
 [[Matrix-led-shield]] 
 [[1-button-shield]] 
-[[RTC-shield]]
+[[RTC-shield]] 
+[[Buzzer-shield]] 
+
 
 
