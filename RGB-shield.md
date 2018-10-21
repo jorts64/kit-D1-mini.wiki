@@ -1,1 +1,3 @@
-gg
+Aquest mòdul porta 7 leds RGB WS2812B, que fan servir un protocol d'un sol fil (per defecte connectat a D4). 
+Nosaltres el farem servir connectat a D8, així que amb un cutter tallarem la connexió a D4 i soldarem un pont al selector de D8:
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/rgb_led_v1.0.0_1_16x9.jpg) ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/rgb_led_v1.0.0_2_D8.jpg)
