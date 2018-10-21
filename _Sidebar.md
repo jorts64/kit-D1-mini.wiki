@@ -8,11 +8,8 @@
 [[Datalogger-shield]] 
 [[Buzzer-shield]] 
 [[DHT-shield]] 
-[[IR-controller-Shield]] 
-[[PIR-shield]]
 [[OLED-Shield]]
 [[sem%C3%A0for-2-leds]]
-Arduino esclau
 
 # [[kit-D1-mini-R1]]
 [[tripler-base]] 
