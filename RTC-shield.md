@@ -10,3 +10,4 @@ La llibreria [RTClib (Adafruit)](https://github.com/adafruit/RTClib) incorporada
 
 ## Enllaços
 * [https://robotdyn.com/wifi-d1-mini-shield-rtc-ds1307-real-time-clock-with-battery.html](https://robotdyn.com/wifi-d1-mini-shield-rtc-ds1307-real-time-clock-with-battery.html)
+* [http://robotpersonal.es/product.php?id_product=260](http://robotpersonal.es/product.php?id_product=260)
