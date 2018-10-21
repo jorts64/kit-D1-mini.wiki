@@ -5,10 +5,9 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 
 ## Modificacions
 * A la tripler base s'han afegit pins per tenir una sortida de servo a 5V (connectat a D6) i connexions I2C (s'elimina el connector DHT shield, que a la nova versió fa servir un connector específic en trencar la placa)
-* Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
 * Canvi de la WS2812B RGB Shield per la [[RGB shield]], configurable i amb 7 LEDs RGB (connectada a D8)
 * [[Relay shield V2.0.0]], (configurada a pin D7) reemplaça l'anterior que era incompatible amb el bus I2C 
-* [Matrix LED shield](https://wiki.wemos.cc/products:d1_mini_shields:matrix_led_shield) sense canvis
+* [[Matrix-led-shield]] sense canvis
 * [1 button shield](https://wiki.wemos.cc/products:d1_mini_shields:1-button_shield) sense canvis
 * [[RTC shield]] reemplaça a Datalogger shield, per estalviar pins a costa de perdre la SD real (sempre es pot treballar el prototip amb la SD virtual, limitant la capacitat)
 * [Buzzer shield](https://wiki.wemos.cc/products:d1_mini_shields:buzzer_shield) sense canvis (pin D5)
@@ -17,6 +16,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Afegit [PIR shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield) (D6)
 * Eliminat 2n D1-mini
 * OLED shield [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
+* Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
 * Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
