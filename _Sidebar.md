@@ -9,7 +9,7 @@
 [[Buzzer-shield]] 
 [[DHT-shield]] 
 [[OLED-Shield]]
-[[sem%C3%A0for-2-leds]]
+[[semàfor-2-leds]]
 
 # [[kit-D1-mini-R1]]
 [[tripler-base]] 
