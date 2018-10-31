@@ -1,3 +1,4 @@
+[Exemples HTML5](https://github.com/jorts64/kit-D1-mini/wiki/interf%C3%ADcie-web-HTML5)
 # [Versió inicial](https://github.com/jorts64/kit-D1-mini/wiki)
 [[tripler-base]] 
 [[D1-mini]] 
