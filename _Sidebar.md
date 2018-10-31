@@ -1,3 +1,4 @@
+[Instal·lació Arduino per a ESP8266](https://github.com/jorts64/kit-D1-mini/wiki/instal%C2%B7laci%C3%B3-de-l'Arduino-IDE-amb-l'extensi%C3%B3-per-treballar-amb-els-xips-ESP8266)
 [Exemples HTML5](https://github.com/jorts64/kit-D1-mini/wiki/interf%C3%ADcie-web-HTML5)
 # [Versió inicial](https://github.com/jorts64/kit-D1-mini/wiki)
 [[tripler-base]] 
