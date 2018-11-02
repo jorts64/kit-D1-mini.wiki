@@ -3,6 +3,8 @@ Amb la intenció de guanyar compatibilitat entre els mòduls i millorar les pres
 
 Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [prototips comercials](https://github.com/jorts64/kit-D1-mini/blob/master/docs/Projectes%20kit%20D1%20R1%20-%20Full%201.pdf)
 
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/kit%20D1%20mini%20R1.jpg)
+
 ## Modificacions
 * A la tripler base s'han afegit pins per tenir una sortida de servo a 5V (connectat a D6) i connexions I2C (s'elimina el connector DHT shield, que a la nova versió fa servir un connector específic en trencar la placa)
 * Canvi de la WS2812B RGB Shield per la [[RGB shield]], configurable i amb 7 LEDs RGB (connectada a D8)
