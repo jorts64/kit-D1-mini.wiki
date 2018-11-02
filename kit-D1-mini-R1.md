@@ -19,7 +19,9 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Eliminat 2n D1-mini
 * [[OLED shield]] [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
 * Eliminat Shield de semàfor, es pot simular amb la RGB shield.
-* Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
+* Afegits [[components externs]], com ara un [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
+* Modificada capsa, disseny modular per a impressores petites en dos parts: [part 1](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20P1%20R1.stl), [part 2](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20P2%20R1.stl)
+* Afegida [caràtula](https://github.com/jorts64/kit-D1-mini/blob/master/docs/VHS%20kit%20D1%20mini%20R1.pdf) per a la capsa VHS
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
 * Shields de connexions CON1 (D6 i 5V a J3, D0 (3/4) D5 (4/4) i 3,3V a J4) i CON2 (A0 i 3,3V a J3, D1 (3/4) D2 (4/4) i 3,3V a J4) configurades a partir d'un [[Shield de connexions]] de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
