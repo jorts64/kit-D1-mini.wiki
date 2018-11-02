@@ -6,7 +6,7 @@ Les primeres versions del kit fan servir la [versió 1.1.0](https://wiki.wemos.c
 
 ## Actualitzacions
 Wemos (ara LOLIN) ha actualitzat aquest shield incorporant 2 polsadors laterals amb connexió configurable.
-Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem els pins amb les connexions inicials (D3 i D4). Caldrà anar amb compte i no prémer aquests polsadors si treballem amb la [[IR control shield]], que utilitza els mateixos pins (però podem utilitzar la pantalla OLED igualment).
+Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem els pins amb les connexions inicials (D3 i D4). Caldrà anar amb compte i no prémer aquests polsadors si treballem amb la [[IR controller shield]], que utilitza els mateixos pins (però podem utilitzar la pantalla OLED igualment).
 ![OLED Shield V2.0.0](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/oled_v2.0.0_2_16x9.jpg)
 
 ## Exemples de codi
