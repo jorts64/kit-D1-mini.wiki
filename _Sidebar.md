@@ -32,6 +32,7 @@
 [[IR-controller-Shield]] 
 [[PIR-shield]]
 [[OLED-shield]]
+[[components externs]]
 [Arduino esclau](https://github.com/jorts64/I2Csapm_firmware)
 
 
