@@ -19,4 +19,4 @@ S'inclou el [codi OpenSCad](https://github.com/jorts64/kit-D1-mini/blob/master/d
 
 ![kit](https://github.com/jorts64/kit-D1-mini/blob/master/docs/kit1.jpg)
 
-Octubre 2018: Després de l'experiència del curs anterior, on els meus alumnes de 1r de Batxillerat les van fer servir als seus projectes, que van presentar al Maker Faire Barcelona 2018 i pels qual van guanyar una distinció Maker of Merit, vaig revisar el kit introduïnt materials encara no disponibles al distribuïdor espanyol: [[kit-D1-mini-R1]]
+Octubre 2018: Després de l'experiència del curs anterior, on els meus alumnes de 1r de Batxillerat les van fer servir als seus projectes, que van presentar al Maker Faire Barcelona 2018 i pels qual van guanyar una distinció [Maker of Merit](https://photos.app.goo.gl/EuWKkNK8kVJhk6tAA), vaig revisar el kit introduint materials encara no disponibles al distribuïdor espanyol: [[kit-D1-mini-R1]]
