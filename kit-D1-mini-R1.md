@@ -19,7 +19,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Eliminat 2n D1-mini
 * [[OLED shield]] [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
 * Eliminat Shield de semàfor, es pot simular amb la RGB shield.
-* Afegits [[components externs]], com ara un [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
+* Afegits [[components externs]], com ara un [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware), així com una funda amb 10 cables Dupont F-F
 * Modificada capsa, disseny modular per a impressores petites en dos parts: [part 1](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20P1%20R1.stl), [part 2](https://github.com/jorts64/kit-D1-mini/blob/master/docs/wemos%20kit%20P2%20R1.stl)
 * Afegida [caràtula](https://github.com/jorts64/kit-D1-mini/blob/master/docs/VHS%20kit%20D1%20mini%20R1.pdf) per a la capsa VHS
 ## Materials per prototips comercials
