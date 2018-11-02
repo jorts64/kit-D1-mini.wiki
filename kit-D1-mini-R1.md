@@ -16,7 +16,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Afegit [[PIR shield]] (D6)
 * Eliminat 2n D1-mini
 * [[OLED shield]] [V2.0.0](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield), però sense connectar els polsadors
-* Shield de semàfor de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina. Substitueix el semàfor amb protoboard shield, i incorpora un polsador.
+* Eliminat Shield de semàfor, es pot simular amb la RGB shield.
 * Afegit [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
