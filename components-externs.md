@@ -7,4 +7,5 @@ Per a facilitar el prototipatge, hem afegit un seguit de components externs:
 * mòdul acceleròmetre + giroscopi I2C GY-521
 * mòdul potenciòmetre
 * mòdul sensor temperatura DS18B20
+
 Per facilitar a seva connexió hem afegit una bossa amb 10 cables Dupont F-F de 5 colors diferents
