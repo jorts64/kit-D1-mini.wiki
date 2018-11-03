@@ -3,7 +3,7 @@ kit wemos D1 mini: documentació, col·lecció d'exemples (especialment interess
 
 Per utilitzar aquest kit necessitarem una [[instal·lació de l'Arduino IDE amb l'extensió per treballar amb els xips ESP8266]]
 
-Si no coneixeu el D1 mini, aquest magnífic [tríptic](https://github.com/jorts64/kit-D1-mini/blob/master/docs/tr%C3%ADptico%20wemos%204.pdf) del distribuïdor espanyol Personal Robotics us farà cinc cèntims de la potència d'aquesta plataforma.
+Si no coneixeu el D1 mini, aquest magnífic [tríptic](https://github.com/jorts64/kit-D1-mini/blob/master/docs/tr%C3%ADptico%20wemos%204.pdf) del distribuïdor espanyol [Personal Robotics](http://robotpersonal.es/es/89-wemoslolin) us farà cinc cèntims de la potència d'aquesta plataforma.
 
 ## Contingut
 * [[tripler base]] amb [[D1 mini]], connector I2C ([[DHT shield]]) i terminals mascle
