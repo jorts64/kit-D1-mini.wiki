@@ -4,6 +4,10 @@
 
 [Projectes](https://github.com/jorts64/kit-D1-mini/wiki/projectes)
 
+[Control sense fils amb SNAP](https://github.com/jorts64/snap-D1_mini-barrera)
+
+[Programació amb MicroBlocks](https://github.com/jorts64/uBlocks-D1-mini)
+
 # [Versió inicial](https://github.com/jorts64/kit-D1-mini/wiki)
 [[tripler-base]] 
 [[D1-mini]] 
