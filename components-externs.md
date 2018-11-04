@@ -1,6 +1,6 @@
 Per a facilitar el prototipatge, hem afegit un seguit de components externs:
 * [Arduino Pro mini com a esclau I2C](https://github.com/jorts64/I2Csapm_firmware)
-* mòdul LED RGB
+* mòdul [LED RGB](https://es.aliexpress.com/store/product/RGB-Module-for-Arduino-Module-LED-Module-Full-Color-LED-Module-Tri-color-LED/1038287_32822965537.html)
 * mòdul 6 LEDs
 * mòdul 4 polsadors
 * mòdul sensor de llum I2C BH1750FVI, encara que també està disponible al fabricant com a [shield](https://wiki.wemos.cc/products:d1_mini_shields:ambient_light_shield)
