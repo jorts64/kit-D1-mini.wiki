@@ -11,7 +11,7 @@ Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem e
 
 ## Exemples de codi
 * Els millors resultats els he aconseguit amb la [llibreria sparkfun/Micro_OLED_Breakout](https://github.com/sparkfun/Micro_OLED_Breakout), encara que ha calgut un [exemple modificat](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED/OLED.ino) configurat per a I2C i amb alguns canvis per a evitar problemes amb el WatchDog
-* Entre les moltes funcions disponibles ,algunes són molt interessants, com ara scrollRight() . Podeu veure un llistat de totes les funcions a la web de [Sparkfun](https://learn.sparkfun.com/tutorials/qwiic-micro-oled-hookup-guide/all#library-overview)
+* Entre les moltes funcions disponibles, algunes són molt interessants, com ara scrollRight(). Podeu veure un llistat de totes les funcions a la web de [sparkfun](https://learn.sparkfun.com/tutorials/qwiic-micro-oled-hookup-guide/all#library-overview)
 
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:oled_shield](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield)
