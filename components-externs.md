@@ -7,6 +7,7 @@ Per a facilitar el prototipatge, hem afegit un seguit de components externs:
 * mòdul acceleròmetre + giroscopi I2C [GY-521](https://es.aliexpress.com/store/product/GY521-GY-521-GY-521-MPU-6050-Module-MPU6050-Module-3-Axis-Analog-Gyro-Sensors-3/2349095_32880000869.html)
 * mòdul [potenciòmetre](https://sites.google.com/a/iepegasoviana.cat/activitats-arduino/moduls-pcb-tires/potenciometre)
 * mòdul sensor temperatura DS18B20, encara que alguns fabricants fan un [shield](https://es.aliexpress.com/store/product/1PCS-LOT-DS18B20-temperature-sensor-module-measurement-module-FOR-WeMos-D1-mini-WIFI-extension-board-learning/1525680_32822769528.html) incompatible amb I2C, en utilitzar el pin D2.
+* microservo 3,7g
 
 Per facilitar a seva connexió hem afegit una bossa amb 10 cables Dupont F-F de 5 colors diferents
 
