@@ -9,3 +9,8 @@ Per a facilitar el prototipatge, hem afegit un seguit de components externs:
 * mòdul sensor temperatura DS18B20, encara que alguns fabricants fan un [shield](https://es.aliexpress.com/store/product/1PCS-LOT-DS18B20-temperature-sensor-module-measurement-module-FOR-WeMos-D1-mini-WIFI-extension-board-learning/1525680_32822769528.html) incompatible amb I2C, en utilitzar el pin D2.
 
 Per facilitar a seva connexió hem afegit una bossa amb 10 cables Dupont F-F de 5 colors diferents
+
+## Exemples de codi
+* [BH1750](https://github.com/jorts64/kit-D1-mini/blob/master/examples/BH1750/BH1750.ino) ens dona pel canal sèrie el nivell de llum en lux
+* [GY-521](https://github.com/jorts64/kit-D1-mini/blob/master/examples/GY-521/GY-521.ino) ens dona les dades d'acceleració, temperatura i gir d'aquest sensor
+* [I2Cscanner](https://github.com/jorts64/kit-D1-mini/blob/master/examples/I2Cscanner/I2Cscanner.ino) fa un escombrat del bus I2C i ens dona les adreces connectades
