@@ -24,7 +24,7 @@ Amb aquest nou conjunt de materials és poden fer fàcilment multitud de [protot
 * Afegida [caràtula](https://github.com/jorts64/kit-D1-mini/blob/master/docs/VHS%20kit%20D1%20mini%20R1.pdf) per a la capsa VHS
 ## Materials per prototips comercials
 Incorporació de nous materials per passar del prototip de viabilitat al prototip comercial (no inclosos en el kit de l'alumne), i així treballar el mecanitzat del prototip (Disseny i impressió 3D)
-* Shields de connexions CON1 (D6 i 5V a J3, D0 (3/4) D5 (4/4) i 3,3V a J4) i CON2 (A0 i 3,3V a J3, D1 (3/4) D2 (4/4) i 3,3V a J4) configurades a partir d'un [[Shield de connexions]] de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
+* Shields de connexions [[CON1]] (D6 i 5V a J3, D0 (3/4) D5 (4/4) i 3,3V a J4) i [[CON2]] (A0 i 3,3V a J3, D1 (3/4) D2 (4/4) i 3,3V a J4) configurades a partir d'un [[Shield de connexions]] de disseny propi en col·laboració amb el meu nebot Javi Orts, produïda a Xina i molt flexible en configuracions) 
 * [Dual base](https://wiki.wemos.cc/products:d1_mini_shields:dual_base)
 ## ToDo (Ampliacions)
 * Afegir [Barometric Pressure Shield](https://wiki.wemos.cc/products:d1_mini_shields:barometric_pressure_shield)
