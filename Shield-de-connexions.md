@@ -28,6 +28,11 @@ Per a cada senyal podem posar una resistència si ens interessa fixar un valor p
 * Si la resistència arriba al forat indicat per un quadrat serà un pull-down (valor per defecte 0V)
 * Si la resistència és una mica més curta i connecta al forat indicat per un cercle serà un pull-up (valor per defecte VCC per a aquest connector)
 
+A continuació podeu veure un exemple real d'aplicació. Uns alumnes meus necessitaven per a un prototip de comercialització del seu treball de recerca un connector per a l'entrada analògica A0. Amb aquest shield el van tenir funcionant en 5 minuts: 
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/JORTS-CON-J4r.jpg)  ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/JORTS-CON-J3r.jpg)
+
+
 
 
 
