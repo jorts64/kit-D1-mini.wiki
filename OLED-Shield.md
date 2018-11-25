@@ -28,3 +28,17 @@ Es poden fer virgueries artesanals en les presentacions (he tornat 35 anys enrer
 ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s4.JPG)
 ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s5.JPG)
 ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s6.JPG)
+
+Un dels avantatges del codi lliure és poder adaptar-lo a les nostres necessitats. Ja no fem servir el símbol de les pesetes (ASCII 158), però no tenim el de l'euro. Podem substituir un per l'altre si a la línea 196 del fitxer font5x7.h de la llibreria canviem
+
+`0xFF, 0x09, 0x29, 0xF6, 0x20,`
+
+per
+
+`0x14, 0x3E, 0x55, 0x41, 0x22,`
+
+Fixeu-vos com queda ara el 8è caràcter de la primera fila
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s7.JPG)
+
+
