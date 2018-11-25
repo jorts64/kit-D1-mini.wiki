@@ -16,3 +16,15 @@ Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem e
 ## Enllaços
 * [https://wiki.wemos.cc/products:d1_mini_shields:oled_shield](https://wiki.wemos.cc/products:d1_mini_shields:oled_shield)
 * [http://robotpersonal.es/product.php?id_product=225](http://robotpersonal.es/product.php?id_product=225)
+
+# Fonts
+## 5x7
+En realitat es tracta del [Code page 437](https://en.wikipedia.org/wiki/Code_page_437) dels IBM dels anys 80.
+Es poden fer virgueries artesanals en les presentacions (he tornat 35 anys enrera de cop, mare meva!)
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s1.JPG)
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s2.JPG)
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s3.JPG)
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s4.JPG)
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s5.JPG)
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s6.JPG)
