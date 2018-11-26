@@ -4,7 +4,7 @@ Malauradament D2 s'utilitza típicament com SDA al bus I2C. Es a dir, si utilitz
 ![RGB shield](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/234-990-thickbox.jpg)
 
 ## Exemples de codi
-* Utilitzant la [llibreria Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) podem fer [variacions sobre el color verd](https://github.com/adafruit/Adafruit_NeoPixel)
+* Utilitzant la [llibreria Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) podem fer [variacions de colors](https://github.com/jorts64/kit-D1-mini/blob/master/examples/RGB/RGB.ino)
 * Podem canviar via web el color amb un [Color_Picker](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Color_Picker/Color_Picker.ino) o amb uns [slider](https://github.com/jorts64/kit-D1-mini/blob/master/examples/slider/slider.ino)
 
 ## Enllaços
