@@ -5,6 +5,7 @@ Malauradament D2 s'utilitza típicament com SDA al bus I2C. Es a dir, si utilitz
 
 ## Exemples de codi
 * Utilitzant la [llibreria Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) podem fer [variacions de colors](https://github.com/jorts64/kit-D1-mini/blob/master/examples/RGB/RGB.ino)
+* Personalment a mi m'agrada molt aquestes [variacions de colors](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Peana/Peana.ino) que vaig fer per un llum ficat a un suport d'una escultura translúcida fets amb la meva impressora 3D.
 * Podem canviar via web el color amb un [Color_Picker](https://github.com/jorts64/kit-D1-mini/blob/master/examples/Color_Picker/Color_Picker.ino) o amb uns [slider](https://github.com/jorts64/kit-D1-mini/blob/master/examples/slider/slider.ino)
 
 ## Enllaços
