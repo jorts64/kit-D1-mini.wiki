@@ -11,6 +11,7 @@ Encara que aqquesta és la versió escollida per la revisió 1 del kit, deixem e
 
 ## Exemples de codi
 * Els millors resultats els he aconseguit amb la [llibreria sparkfun/Micro_OLED_Breakout](https://github.com/sparkfun/Micro_OLED_Breakout), encara que ha calgut un [exemple modificat](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED/OLED.ino) configurat per a I2C i amb alguns canvis per a evitar problemes amb el WatchDog
+* Podem mostrar imatges [bitmap](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED_bitmap/OLED_bitmap.ino)
 * Amb la [versió 2.0.0] podem [seleccionar una opció amb els polsadors](https://github.com/jorts64/kit-D1-mini/blob/master/examples/OLED_select/OLED_select.ino)
 * Entre les moltes funcions disponibles, algunes són molt interessants, com ara scrollRight(). Podeu veure un llistat de totes les funcions a la web de [sparkfun](https://learn.sparkfun.com/tutorials/qwiic-micro-oled-hookup-guide/all#library-overview)
 
@@ -41,5 +42,30 @@ per
 Fixeu-vos com queda ara el 8è caràcter de la primera fila
 
 ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/font5x7s7.JPG)
+
+## Bitmaps
+
+Podem mostrar imatges al nostre display seguint aquest passos:
+* Carreguem la imatge al GIMP i escalem la mida per que hi càpiga al display (màxim 64x48)
+ 
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/bitmap1.png) 
+
+* Fixem la mida de la imatge a 64x48, centrant-la
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/bitmap2.png) 
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/bitmap3.png)
+
+* Exportem la imatge com a BMP, amb 16 bits de codificació
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/bitmap4.png)
+
+* Convertim la imatge en un array C amb l'eina [Bitmap converter](http://en.radzio.dxp.pl/bitmap_converter/), que a Linux funciona si la obrim amb Wine
+
+![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/bitmap5.png)
+
+   
+ 
+
 
 
