@@ -8,7 +8,7 @@ El lector microSD utilitza tots quatre pins D5, D6, D7 i D8.
 
 ## Exemples de codi
 * [Servidor web del contingut SD](https://github.com/jorts64/kit-D1-mini/tree/master/examples/SDserverAP)
-* [Exemple senzill](https://github.com/jorts64/kit-D1-mini/blob/master/examples/RTC_test/RTC_test.ino) d'ús de la llibreria RTC
+* [Exemple senzill](https://github.com/jorts64/kit-D1-mini/blob/master/examples/RTC_test/RTC_test.ino) d'ús del  RTC
 
 
 ## Enllaços
