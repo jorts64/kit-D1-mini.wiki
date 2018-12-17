@@ -3,7 +3,7 @@ Nosaltres el connectarem a D6. Per això tallarem amb un cutter la connexió a D
 ![](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/pir_v1.0.0_1_16x9.jpg) ![https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/pir_v1.0.0_2_D6.jpg](https://github.com/jorts64/kit-D1-mini/blob/master/wiki-img/pir_v1.0.0_2_D6.jpg)
 
 ## Exemples de codi
-* Exemple de [detecció amb el LED intern](https://github.com/wemos/D1_mini_Examples/blob/master/examples/04.Shields/PIR_Shield/pir_simple/pir_simple.ino). Recordeu canviar el pin per D6
+* Exemple de [detecció amb el LED intern](https://github.com/jorts64/kit-D1-mini/blob/master/examples/PIR_test/PIR_test.ino). Fixeu-vos que ja he canviat el pin per D6
 
 ## Enllaços 
 * [https://wiki.wemos.cc/products:d1_mini_shields:pir_shield](https://wiki.wemos.cc/products:d1_mini_shields:pir_shield)
