@@ -18,7 +18,7 @@ Els mòduls D1 mini són una opció molt interessant i econòmica. Porten l'ante
 * D8 GPIO15
 
 ## Especificacions
-* A0 va connectat a un divisor de tensió amb mostra 1/3 per ADC, de forma que A0 pot mesurar en el rang 0:3,3V
+* A0 va connectat a un divisor de tensió amb mostra 1/3 (100k + 220k) per ADC, de forma que A0 pot mesurar en el rang 0:3,3V
 * D4 va connectat al led intern (HIGH = apagat, LOW = encés). A més a més porta un pull-up de 12k.
 * D3 porta un pull-up de 12k. També porta connexió a la senyal DTR/RTS utilitzada per programar el xip, per tant bloqueja sortir del RST si està a LOW en engegar!
 * D8 porta un pull-down de 12k.
