@@ -22,6 +22,7 @@ Els mòduls D1 mini són una opció molt interessant i econòmica. Porten l'ante
 * D4 va connectat al led intern (HIGH = apagat, LOW = encés). A més a més porta un pull-up de 12k.
 * D3 porta un pull-up de 12k. També porta connexió a la senyal DTR/RTS utilitzada per programar el xip, per tant bloqueja sortir del RST si està a LOW en engegar!
 * D8 porta un pull-down de 12k.
+* SoftwareSerial no funciona amb D0, si amb la resta de pins ([veure fòrum Arduno](https://forum.arduino.cc/index.php?topic=354933.0))
 * A la versió 3.0.0 SJ1 permet connectar D0 a RST
 
 * [Esquema (V3.0.0)](https://github.com/jorts64/kit-D1-mini/blob/master/docs/sch_d1_mini_v3.0.0.pdf)
